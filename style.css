@@ -1,0 +1,76 @@
+body {
+            background-color: #f8f9fa;
+        }
+        .hero {
+            background: linear-gradient(to right, #e76abb, #dc3285);
+            color: white;
+            padding: 80px 20px;
+        }
+        .hero img {
+            max-width: 300px;
+        }
+        .produk-card img {
+            height: 200px;
+            object-fit: cover;
+        }
+        footer {
+            background: #212529;
+            color: white;
+        }
+        
+  
+  .navbar-orange {
+      background-color:green; /* orange jualan */
+  }
+
+  .navbar-orange .nav-link,
+  .navbar-orange .navbar-brand {
+      color: #fff;
+      font-weight: 500;
+  }
+
+  .navbar-orange .nav-link:hover {
+      color: #212529;
+  }
+
+
+
+.hero {
+    min-height: 40vh;          /* satu layar penuh */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;    /* tengah vertikal */
+    align-items: center;        /* tengah horizontal */
+    text-align: center;
+    background-color: #f8f9fa;  /* abu muda */
+}
+
+.hero img {
+    width: 200px;
+    margin-bottom: 20px;
+}
+
+.hero h2 {
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.btn-orange {
+    background-color: #ff7a00;
+    color: white;
+    padding: 12px 30px;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-orange:hover {
+    background-color: #e86c00;
+    color: white;
+}
+
+.hero {
+    background: transparent;
+}
+
